@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whatsapp API - Front-End</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+</head>
+<body>
+    <header>
+      <h1>API Whatsapp</h1>
+    </header>
+    <div id="container">
+        <section id="usuarios">
+            <header>Conversas</header>
+            <div id="listaUsuarios" class="lista-usuarios"></div>
+        </section>
+
+        <section id="Conversas" style="display: none;">
+            <header id="detalhesUsuario"></header>
+            <ul id="mensagens"></ul>
+            <div id="inputArea">
+                <input type="text" id="mensagemInput" placeholder="Digite uma mensagem..." disabled>
+                <button id="enviarBtn" disabled>Enviar</button>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
